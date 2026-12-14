@@ -1,21 +1,115 @@
-# 💫 About Me:
-🔭 I’m currently working on:<br>- A CGI short film using Unreal Engine<br>- Developing a portfolio website using React and Next.js<br><br>👯 I’m looking to collaborate on:<br>- Open-source Unreal Engine plugins<br>- Cross-platform mobile apps or game development<br>- Web development projects with MERN stack (MongoDB, Express, React, Node.js)<br><br>🤝 I’m looking for help with:<br>- AI integration in Unreal Engine for game mechanics<br>- Improving performance and security in web applications<br>- Feedback on my CGI film workflow<br><br>🌱 I’m currently learning:<br>- Advanced C++ for game development<br>- Docker for containerizing applications<br>- 3D animation and rendering techniques for film production<br><br>💬 Ask me about:<br>- Game development in Unreal Engine<br>- Web development with React, NextJS and Node.js<br>- CGI and animation workflows<br><br>⚡ Fun fact:<br>- I love speedrunning old video games in my spare time<br>- I built a robot from scrap electronics once
+<div align="center">
 
+<table width="100%">
+<tr>
+<td width="64%" valign="middle">
+<p><sub>RECRUITER SIGNAL BRIEF · princemerja1</sub></p>
+<h1>Prince</h1>
+<h2>Frontend or full-stack engineer</h2>
+<p>Building useful software and sharing the work in public.</p>
+<p><strong>● Building and sharing work in public</strong></p>
 
-## 🌐 Socials:
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/prince_merja_.1) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/prince-merja-26532b2a3) [![Twitch](https://img.shields.io/badge/Twitch-%239146FF.svg?logo=Twitch&logoColor=white)](https://twitch.tv/prince_merja_1) 
+<p><a href="https://github.com/princemerja1">GitHub</a> &nbsp;·&nbsp; <a href="https://princemerja.me">Website</a></p>
+</td>
+<td width="36%" valign="middle" align="center">
+<img src="https://avatars.githubusercontent.com/u/89233327?u=669bb828534bd1c45050cb223abc75bf45fa3c3d&amp;v=4" width="180" alt="Prince GitHub avatar" />
+</td>
+</tr>
+</table>
+</div>
 
-# 💻 Tech Stack:
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=flat&logo=c&logoColor=white) ![C#](https://img.shields.io/badge/c%23-%23239120.svg?style=flat&logo=csharp&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=flat&logo=c%2B%2B&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=flat&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=flat&logo=css3&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=flat&logo=python&logoColor=ffdd54) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=flat&logo=typescript&logoColor=white) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=flat&logo=vercel&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=flat&logo=firebase) ![GithubPages](https://img.shields.io/badge/github%20pages-121013?style=flat&logo=github&logoColor=white) ![Chakra](https://img.shields.io/badge/chakra-%234ED1C5.svg?style=flat&logo=chakraui&logoColor=white) ![Next JS](https://img.shields.io/badge/Next-black?style=flat&logo=next.js&logoColor=white) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=flat&logo=node.js&logoColor=white) ![OpenCV](https://img.shields.io/badge/opencv-%23white.svg?style=flat&logo=opencv&logoColor=white) ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=flat&logo=tailwind-css&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-a08021?style=flat&logo=firebase&logoColor=ffcd34) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=flat&logo=mongodb&logoColor=white) ![Adobe](https://img.shields.io/badge/adobe-%23FF0000.svg?style=flat&logo=adobe&logoColor=white) ![Adobe After Effects](https://img.shields.io/badge/Adobe%20After%20Effects-9999FF.svg?style=flat&logo=Adobe%20After%20Effects&logoColor=white) ![Adobe Fonts](https://img.shields.io/badge/Adobe%20Fonts-000B1D.svg?style=flat&logo=Adobe%20Fonts&logoColor=white) ![Adobe Illustrator](https://img.shields.io/badge/adobe%20illustrator-%23FF9A00.svg?style=flat&logo=adobe%20illustrator&logoColor=white) ![Adobe Lightroom](https://img.shields.io/badge/Adobe%20Lightroom-31A8FF.svg?style=flat&logo=Adobe%20Lightroom&logoColor=white) ![Adobe Lightroom Classic](https://img.shields.io/badge/Adobe%20Lightroom%20Classic-31A8FF.svg?style=flat&logo=Adobe%20Lightroom%20Classic&logoColor=white) ![Adobe Photoshop](https://img.shields.io/badge/adobe%20photoshop-%2331A8FF.svg?style=flat&logo=adobe%20photoshop&logoColor=white) ![Adobe Premiere Pro](https://img.shields.io/badge/Adobe%20Premiere%20Pro-9999FF.svg?style=flat&logo=Adobe%20Premiere%20Pro&logoColor=white) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=flat&logo=figma&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=flat&logo=Canva&logoColor=white) ![Blender](https://img.shields.io/badge/blender-%23F5792A.svg?style=flat&logo=blender&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=flat&logo=github&logoColor=white) ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=flat&logo=docker&logoColor=white) ![Jira](https://img.shields.io/badge/jira-%230A0FFF.svg?style=flat&logo=jira&logoColor=white) ![Trello](https://img.shields.io/badge/Trello-%23026AA7.svg?style=flat&logo=Trello&logoColor=white) ![Raspberry Pi](https://img.shields.io/badge/-RaspberryPi-C51A4A?style=flat&logo=Raspberry-Pi)  ![Meta](https://img.shields.io/badge/Meta-%230467DF.svg?style=flat&logo=Meta&logoColor=white) ![Notion](https://img.shields.io/badge/Notion-%23000000.svg?style=flat&logo=notion&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=princemerja1&theme=dark&hide_border=false&include_all_commits=true&count_private=false)<br/>
-![](https://github-readme-streak-stats.herokuapp.com/?user=princemerja1&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=princemerja1&theme=dark&hide_border=false&include_all_commits=true&count_private=false&layout=compact)
+<h2>What teams can evaluate quickly</h2>
 
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=princemerja1&limit=5&theme=dark&combine_all_yearly_contributions=true)
+<table width="100%">
+<tr>
+<td width="33%" valign="top"><h3>Role fit</h3><p>Frontend or full-stack engineer · TypeScript · Markdown · Python</p></td>
+<td width="33%" valign="top"><h3>Public proof</h3><p>9 repositories · 2 stars</p></td>
+<td width="33%" valign="top"><h3>Momentum</h3><p>669 contributions · 91 active days</p></td>
+</tr>
+</table>
 
----
-[![](https://visitcount.itsvg.in/api?id=princemerja1&icon=0&color=0)](https://visitcount.itsvg.in)
+<p><sub>Building useful software and sharing the work in public.</sub></p>
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+<h2>Proof at a glance</h2>
+
+<table width="100%">
+<tr>
+<td width="25%" align="center"><strong>9</strong><br /><sub>Repositories</sub></td>
+<td width="25%" align="center"><strong>2</strong><br /><sub>Stars</sub></td>
+<td width="25%" align="center"><strong>669</strong><br /><sub>Contributions</sub></td>
+<td width="25%" align="center"><strong>1</strong><br /><sub>Followers</sub></td>
+</tr>
+</table>
+
+<p align="center">
+<a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=princemerja1"><picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stats?username=princemerja1&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F89233327%3Fu%3D669bb828534bd1c45050cb223abc75bf45fa3c3d%26v%3D4&v=recruiter-stats-1&mode=light" />
+  <img src="https://www.gitskins.com/api/section/stats?username=princemerja1&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F89233327%3Fu%3D669bb828534bd1c45050cb223abc75bf45fa3c3d%26v%3D4&v=recruiter-stats-1&mode=dark" width="100%" alt="Prince GitHub proof metrics" />
+</picture></a>
+</p>
+
+<h2>Selected work</h2>
+
+<table width="100%">
+<tr>
+<td width="58%" valign="top">
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/projects?username=princemerja1&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F89233327%3Fu%3D669bb828534bd1c45050cb223abc75bf45fa3c3d%26v%3D4&repos=princemerja1%2FGitCraft-Server%2Cprincemerja1%2Fn8n%2Cprincemerja1%2Fautodeploy-ai%2Cprincemerja1%2Fskullbreaker_tournament&v=recruiter-projects-1&mode=light" />
+  <img src="https://www.gitskins.com/api/section/projects?username=princemerja1&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F89233327%3Fu%3D669bb828534bd1c45050cb223abc75bf45fa3c3d%26v%3D4&repos=princemerja1%2FGitCraft-Server%2Cprincemerja1%2Fn8n%2Cprincemerja1%2Fautodeploy-ai%2Cprincemerja1%2Fskullbreaker_tournament&v=recruiter-projects-1&mode=dark" width="100%" alt="Prince selected projects" />
+</picture>
+</td>
+<td width="42%" valign="top">
+<h3><a href="https://github.com/princemerja1/GitCraft-Server">GitCraft-Server</a></h3>
+<p>Gitcraft Server helps Minecraft players host and play together using GitHub Codespaces, without stressing their PC. Run a cloud-based server with 8–16</p>
+<p><sub>Shell · ⭐ 2 · 🍴 7</sub></p>
+<p><a href="https://github.com/princemerja1/GitCraft-Server">Read the repository →</a></p>
+</td>
+</tr>
+</table>
+
+<table width="100%">
+<tr>
+<td width="33%" valign="top"><h3><a href="https://github.com/princemerja1/n8n">n8n</a></h3><p>A selected public project.</p><p><sub>Open source · ⭐ 0</sub></p></td>
+<td width="33%" valign="top"><h3><a href="https://github.com/princemerja1/autodeploy-ai">autodeploy-ai</a></h3><p>A selected public project.</p><p><sub>TypeScript · ⭐ 0</sub></p></td>
+<td width="33%" valign="top"><h3><a href="https://github.com/princemerja1/skullbreaker_tournament">skullbreaker_tournament</a></h3><p>A selected public project.</p><p><sub>TypeScript · ⭐ 0</sub></p></td>
+</tr>
+</table>
+
+<h2>Technical toolkit</h2>
+
+<p align="center">
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stack?username=princemerja1&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F89233327%3Fu%3D669bb828534bd1c45050cb223abc75bf45fa3c3d%26v%3D4&v=recruiter-stack-1&mode=light" />
+  <img src="https://www.gitskins.com/api/section/stack?username=princemerja1&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F89233327%3Fu%3D669bb828534bd1c45050cb223abc75bf45fa3c3d%26v%3D4&v=recruiter-stack-1&mode=dark" width="100%" alt="Prince technology stack" />
+</picture>
+</p>
+
+<table width="100%">
+<tr>
+<td width="20%" align="center"><strong>TypeScript</strong><br /><sub>74% of public code</sub></td>
+<td width="20%" align="center"><strong>Markdown</strong><br /><sub>20% of public code</sub></td>
+<td width="20%" align="center"><strong>Python</strong><br /><sub>2% of public code</sub></td>
+<td width="20%" align="center"><strong>PLpgSQL</strong><br /><sub>2% of public code</sub></td>
+<td width="20%" align="center"><strong>JavaScript</strong><br /><sub>1% of public code</sub></td>
+</tr>
+</table>
+
+<h2>Consistency signal</h2>
+
+<p align="center">
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/heatmap?username=princemerja1&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F89233327%3Fu%3D669bb828534bd1c45050cb223abc75bf45fa3c3d%26v%3D4&v=recruiter-heatmap-1&mode=light" />
+  <img src="https://www.gitskins.com/api/section/heatmap?username=princemerja1&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F89233327%3Fu%3D669bb828534bd1c45050cb223abc75bf45fa3c3d%26v%3D4&v=recruiter-heatmap-1&mode=dark" width="100%" alt="Prince contribution activity" />
+</picture>
+</p>
+
+<hr />
+
+<table width="100%">
+<tr>
+<td width="62%" valign="middle"><h2>Let’s talk about the next build</h2><p>Open to thoughtful teams, ambitious products, and useful engineering work.</p></td>
+<td width="38%" valign="middle" align="right"><a href="https://github.com/princemerja1">GitHub</a><br /><a href="https://princemerja.me">Website</a></td>
+</tr>
+</table>
+
+<p align="center"><sub>Prince · recruiter-ready profile generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=princemerja1">GitSkins</a></sub></p>
